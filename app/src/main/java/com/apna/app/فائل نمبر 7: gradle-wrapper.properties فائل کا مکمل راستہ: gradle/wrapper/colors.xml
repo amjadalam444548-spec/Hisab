@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="apna_green">#16834A</color>
+    <color name="apna_dark_green">#105C35</color>
+    <color name="apna_light_green">#E8F5EC</color>
+    <color name="apna_white">#FFFFFF</color>
+    <color name="apna_background">#F5FFF8</color>
+    <color name="apna_text">#183D2B</color>
+    <color name="apna_gray">#808080</color>
+</resources>
