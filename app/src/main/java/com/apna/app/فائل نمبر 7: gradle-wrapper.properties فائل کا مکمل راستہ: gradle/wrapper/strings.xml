@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">APNA</string>
+    <string name="app_tagline">Apna Paisa, Apni Bachat</string>
+    <string name="language_english">English</string>
+    <string name="language_urdu">اردو</string>
+</resources>
