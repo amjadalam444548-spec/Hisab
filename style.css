@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+  }
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f5fff8;
+color: #183d2b;
+}
+
+button {
+background: #16834a;
+color: white;
+border: none;
+border-radius: 8px;
+padding: 12px 20px;
+cursor: pointer;
+}
+
+input, select {
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 8px;
+}
+
+.container {
+max-width: 600px;
+margin: auto;
+padding: 20px;
+}
