@@ -1,0 +1,10 @@
+{
+"name": "apna-app",
+"version": "1.0.0",
+"private": true,
+"description": "APNA - Apna Paisa, Apni Bachat",
+"scripts": {
+"start": "echo APNA Application",
+"build": "echo APNA Build Complete"
+}
+}
